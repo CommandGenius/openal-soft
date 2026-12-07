@@ -295,7 +295,7 @@ constinit auto BackendList = std::to_array<BackendInfo>({
 [[nodiscard]] constexpr auto GetInvalidValueString() noexcept { return "Invalid Value"; }
 [[nodiscard]] constexpr auto GetOutOfMemoryString() noexcept { return "Out of Memory"; }
 
-[[nodiscard]] constexpr auto GetDefaultName() noexcept { return "Speakers (Modi 5)\0"; }
+[[nodiscard]] constexpr auto GetDefaultName() noexcept { return "Speakers (3- Modi 5)\0"; }
 
 #ifdef _WIN32
 [[nodiscard]] constexpr auto GetDevicePrefix() noexcept { return "OpenAL Soft on "sv; }
